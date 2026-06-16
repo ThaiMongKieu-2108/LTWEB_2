@@ -1,0 +1,33 @@
+<div th:fragment="vocab_table" class="card card-custom bg-white mb-5">
+    <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center border-bottom">
+        <h5 class="m-0 fw-bold text-primary"><i class="bi bi-book me-2"></i>Quản lý Kho Từ vựng Tiếng Nhật</h5>
+        <button class="btn btn-success btn-sm"><i class="bi bi-plus-circle me-1"></i>Thêm từ mới</button>
+    </div>
+    <div class="card-body p-0">
+        <table class="table table-hover align-middle m-0">
+            <thead class="table-light">
+                <tr>
+                    <th class="ps-4">ID</th>
+                    <th>Từ vựng (Kanji)</th>
+                    <th>Cách đọc (Furigana)</th>
+                    <th>Ý nghĩa tiếng Việt</th>
+                    <th>Cấp độ</th>
+                    <th class="text-center pe-4">Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="vocab : ${vocabularies}">
+                    <td class="ps-4" th:text="${vocab.vocabularyId}">1</td>
+                    <td class="fw-bold fs-5 text-dark" th:text="${vocab.word}">先生</td>
+                    <td class="text-secondary" th:text="${vocab.reading}">せんせい</td>
+                    <td th:text="${vocab.meaning}">Giáo viên, thầy cô</td>
+                    <td><span class="badge bg-dark"
+                            th:text="${vocab.jlptLevel != null ? vocab.jlptLevel.levelName : 'N5'}">N5</span></td>
+                    <td class="text-center pe-4">
+                        <button class="btn btn-outline-primary btn-sm"><i class="bi bi-pencil"></i></button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

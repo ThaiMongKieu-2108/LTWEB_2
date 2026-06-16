@@ -1,0 +1,23 @@
+<div th:fragment="grammar_table" class="card card-custom bg-white mb-5">
+    <div class="card-header bg-white py-3 border-bottom">
+        <h5 class="m-0 fw-bold text-primary"><i class="bi bi-journal-text me-2"></i>Quản lý Cấu trúc Ngữ pháp</h5>
+    </div>
+    <div class="card-body p-0">
+        <table class="table table-hover align-middle m-0">
+            <thead class="table-light">
+                <tr>
+                    <th class="ps-4">Cấu trúc mẫu</th>
+                    <th>Ý nghĩa</th>
+                    <th>Giải thích</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="grammar : ${grammars}">
+                    <td class="ps-4 fw-bold text-danger" th:text="${grammar.pattern}">～うちに</td>
+                    <td th:text="${grammar.meaning}">Trong lúc...</td>
+                    <td th:text="${grammar.explanation}">Giải thích...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
