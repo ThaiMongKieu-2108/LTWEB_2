@@ -8,7 +8,9 @@ import JlptManager from './components/JlptManager'
 import AdminSwitch from './components/AdminSwitch'
 import AdminUserPreview from './components/AdminUserPreview'
 import UserManager from './components/UserManager'
-
+import ReadingManager from './components/ReadingManager'
+import ListeningManager from './components/ListeningManager'
+import ExamManager from './components/ExamManager'
 const stats = [
   { title: 'Tổng người dùng', value: '1,248', description: 'Tài khoản đang hoạt động' },
   { title: 'Từ vựng', value: '3,520', description: 'Kho dữ liệu hiện có' },
@@ -22,6 +24,9 @@ const modules = [
   { key: 'grammar', title: 'Ngữ pháp', component: <GrammarManager /> },
   { key: 'kanji', title: 'Kanji', component: <KanjiManager /> },
   { key: 'jlpt', title: 'JLPT', component: <JlptManager /> },
+  { key: 'reading', title: 'Đọc hiểu', component: <ReadingManager /> },
+  { key: 'listening', title: 'Nghe hiểu', component: <ListeningManager /> },
+  { key: 'exams', title: 'Đề thi thử', component: <ExamManager /> },
   { key: 'users', title: 'User', component: <UserManager /> },
 ]
 
