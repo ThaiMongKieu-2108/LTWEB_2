@@ -23,14 +23,37 @@ public class AdminGrammarController {
     }
 
     @PostMapping
-    public ResponseEntity<Grammar> createGrammar(@RequestBody Grammar grammar) {
+    public ResponseEntity<?> createGrammar(@RequestBody Grammar grammar) {
+        if (grammar.getJlptLevelID() == null || grammar.getJlptLevelID() < 1 || grammar.getJlptLevelID() > 5) {
+            return ResponseEntity.badRequest().body(java.util.Map.of("message", "Cấp độ JLPT phải từ 1 đến 5."));
+        }
         return ResponseEntity.status(HttpStatus.CREATED).body(grammarRepository.save(grammar));
     }
 
+    @PostMapping("/bulk")
+    public ResponseEntity<?> createGrammarsBulk(@RequestBody List<Grammar> grammars) {
+        for (Grammar g : grammars) {
+            if (g.getJlptLevelID() == null || g.getJlptLevelID() < 1 || g.getJlptLevelID() > 5) {
+                return ResponseEntity.badRequest().body(java.util.Map.of("message", "Cấp độ JLPT phải từ 1 đến 5 cho mẫu: " + g.getPattern()));
+            }
+            if (g.getPattern() == null || g.getPattern().isBlank() || 
+                g.getMeaning() == null || g.getMeaning().isBlank() || 
+                g.getExplanation() == null || g.getExplanation().isBlank() || 
+                g.getExample() == null || g.getExample().isBlank()) {
+                return ResponseEntity.badRequest().body(java.util.Map.of("message", "Các trường cấu trúc, ý nghĩa, giải thích và ví dụ không được để trống."));
+            }
+        }
+        List<Grammar> saved = grammarRepository.saveAll(grammars);
+        return ResponseEntity.status(HttpStatus.CREATED).body(saved);
+    }
+
     @PutMapping("/{id}")
-    public ResponseEntity<Grammar> updateGrammar(@PathVariable Long id, @RequestBody Grammar grammar) {
+    public ResponseEntity<?> updateGrammar(@PathVariable Long id, @RequestBody Grammar grammar) {
         if (!grammarRepository.existsById(id)) {
             return ResponseEntity.notFound().build();
+        }
+        if (grammar.getJlptLevelID() == null || grammar.getJlptLevelID() < 1 || grammar.getJlptLevelID() > 5) {
+            return ResponseEntity.badRequest().body(java.util.Map.of("message", "Cấp độ JLPT phải từ 1 đến 5."));
         }
         grammar.setGrammarID(id);
         return ResponseEntity.ok(grammarRepository.save(grammar));

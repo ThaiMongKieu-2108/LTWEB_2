@@ -13,6 +13,56 @@ function GrammarManager() {
     const [page, setPage] = useState(1)
     const [searchTerm, setSearchTerm] = useState('')
 
+    // Bulk Add States
+    const [bulkData, setBulkData] = useState('')
+    const [bulkJlpt, setBulkJlpt] = useState(5)
+
+    const handleBulkSubmit = async (event) => {
+        event.preventDefault()
+        if (!bulkData.trim()) return
+
+        const lines = bulkData.split('\n')
+        const grammars = []
+        for (const line of lines) {
+            const trimmed = line.trim()
+            if (!trimmed) continue
+            
+            const parts = trimmed.split('|')
+            if (parts.length < 4) {
+                alert('Mỗi dòng phải có đầy đủ 4 phần cách nhau bằng dấu | (Cấu trúc | Ý nghĩa | Giải thích | Ví dụ)')
+                return
+            }
+
+            const [pattern, meaning, explanation, example] = parts.map(p => p.trim())
+            grammars.push({
+                pattern,
+                meaning,
+                explanation,
+                example,
+                jlptLevelID: bulkJlpt
+            })
+        }
+
+        try {
+            const response = await fetch('http://localhost:8080/api/admin/grammars/bulk', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(grammars),
+            })
+
+            if (response.ok) {
+                setBulkData('')
+                setViewMode('list')
+                await loadItems()
+            } else {
+                const errData = await response.json()
+                alert(`Thêm Ngữ pháp hàng loạt thất bại: ${errData.message || 'Lỗi không xác định'}`)
+            }
+        } catch (error) {
+            alert('Không thể kết nối đến server để nhập Ngữ pháp hàng loạt.')
+        }
+    }
+
     const loadItems = async () => {
         const response = await fetch(API_URL)
         const data = await response.json()
@@ -59,7 +109,48 @@ function GrammarManager() {
 
     return (
         <GenericCrudPanel title="Quản lý ngữ pháp" description="Thêm, sửa và xóa dữ liệu ngữ pháp từ database hiện có.">
-            {viewMode === 'form' ? (
+            {viewMode === 'bulk' ? (
+                <div>
+                    <div className="toolbar">
+                        <button type="button" className="secondary-btn" onClick={() => { setBulkData(''); setViewMode('list') }}>Quay lại danh sách</button>
+                    </div>
+                    <form onSubmit={handleBulkSubmit} className="form-grid">
+                        <h3 style={{ color: '#fff', margin: '0 0 4px 0', fontSize: '18px' }}>Thêm Ngữ Pháp Hàng Loạt</h3>
+                        <p style={{ color: 'var(--color-text-muted)', fontSize: '13px', margin: '0 0 16px 0', lineHeight: '1.4' }}>
+                            Nhập danh sách cấu trúc ngữ pháp của bạn dưới đây. Định dạng mỗi dòng:<br />
+                            <code>Cấu trúc | Ý nghĩa | Giải thích | Ví dụ</code><br />
+                            Ví dụ:<br />
+                            <code>〜ために | Để, cho | Chỉ mục đích hành động | Nのために、V-るために</code><br />
+                            <code>〜つもりです | Định làm gì | Thể hiện dự định, kế hoạch | V-るつもりです</code>
+                        </p>
+                        
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', maxWidth: '300px', marginBottom: '12px' }}>
+                            <label style={{ color: 'var(--color-text-light)', fontSize: '13px', fontWeight: 'bold' }}>Cấp độ JLPT áp dụng chung</label>
+                            <select value={bulkJlpt} onChange={(e) => setBulkJlpt(Number(e.target.value))}>
+                                <option value={5}>JLPT N5</option>
+                                <option value={4}>JLPT N4</option>
+                                <option value={3}>JLPT N3</option>
+                                <option value={2}>JLPT N2</option>
+                                <option value={1}>JLPT N1</option>
+                            </select>
+                        </div>
+
+                        <textarea 
+                            rows={10} 
+                            placeholder="〜ために|Để|Giải thích|Ví dụ&#10;〜つもりです|Dự định|Giải thích|Ví dụ" 
+                            value={bulkData} 
+                            onChange={(e) => setBulkData(e.target.value)} 
+                            required 
+                            style={{ fontFamily: 'monospace', height: '180px' }}
+                        />
+
+                        <div className="form-actions">
+                            <button type="submit" className="primary-btn">Nhập {bulkData.split('\n').filter(l => l.trim()).length} cấu trúc</button>
+                            <button type="button" className="secondary-btn" onClick={() => { setBulkData(''); setViewMode('list') }}>Hủy</button>
+                        </div>
+                    </form>
+                </div>
+            ) : viewMode === 'form' ? (
                 <div>
                     <div className="toolbar">
                         <button type="button" className="secondary-btn" onClick={() => { resetForm(); setViewMode('list') }}>Quay lại danh sách</button>
@@ -69,7 +160,18 @@ function GrammarManager() {
                         <input name="meaning" placeholder="Meaning" value={formData.meaning} onChange={(event) => setFormData({ ...formData, meaning: event.target.value })} required />
                         <input name="explanation" placeholder="Explanation" value={formData.explanation} onChange={(event) => setFormData({ ...formData, explanation: event.target.value })} required />
                         <input name="example" placeholder="Example" value={formData.example} onChange={(event) => setFormData({ ...formData, example: event.target.value })} required />
-                        <input name="jlptLevelID" type="number" placeholder="JLPT Level" value={formData.jlptLevelID} onChange={(event) => setFormData({ ...formData, jlptLevelID: Number(event.target.value) })} />
+                        
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                            <label style={{ fontSize: '12px', color: 'var(--color-text-muted)' }}>Cấp độ JLPT</label>
+                            <select name="jlptLevelID" value={formData.jlptLevelID} onChange={(event) => setFormData({ ...formData, jlptLevelID: Number(event.target.value) })} required>
+                                <option value={5}>JLPT N5</option>
+                                <option value={4}>JLPT N4</option>
+                                <option value={3}>JLPT N3</option>
+                                <option value={2}>JLPT N2</option>
+                                <option value={1}>JLPT N1</option>
+                            </select>
+                        </div>
+                        
                         <div className="form-actions">
                             <button type="submit" className="primary-btn">{editingId ? 'Cập nhật' : 'Thêm mới'}</button>
                             <button type="button" className="secondary-btn" onClick={() => { resetForm(); setViewMode('list') }}>Hủy</button>
@@ -80,7 +182,10 @@ function GrammarManager() {
                 <div>
                     <div className="toolbar toolbar-between">
                         <input className="search-input" placeholder="Tìm kiếm theo mẫu, nghĩa" value={searchTerm} onChange={(event) => { setSearchTerm(event.target.value); setPage(1) }} />
-                        <button type="button" className="primary-btn" onClick={openCreateForm}>Thêm mới</button>
+                        <div style={{ display: 'flex', gap: '8px' }}>
+                            <button type="button" className="secondary-btn" onClick={() => setViewMode('bulk')}>Thêm hàng loạt</button>
+                            <button type="button" className="primary-btn" onClick={openCreateForm}>Thêm mới</button>
+                        </div>
                     </div>
                     <div className="table-wrapper">
                         <table>

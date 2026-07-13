@@ -1,18 +1,40 @@
 import { useState, useEffect } from 'react'
 
-function VocabModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
+function VocabModule({ dataList, topicsList = [], loading, searchKeyword, setSearchKeyword, userSrsMap = {}, onAddToSrs, onReviewSrs }) {
     const [selectedItem, setSelectedItem] = useState(null)
     const [isFlipped, setIsFlipped] = useState(false)
     const [learnedIds, setLearnedIds] = useState([])
+    const [selectedTopic, setSelectedTopic] = useState('all')
+
+    // Reset topic when dataList changes (e.g. changing level)
+    useEffect(() => {
+        setSelectedTopic('all')
+    }, [dataList])
+
+    // Get distinct topic IDs
+    const topicIds = topicsList.length > 0 
+        ? topicsList.map(t => t.topicID !== undefined ? t.topicID : t.topicId) 
+        : [...new Set(dataList.map(item => item.topicID !== undefined ? item.topicID : item.topicId || 1))].sort((a, b) => a - b)
+
+    const getTopicName = (topicId) => {
+        const t = topicsList.find(x => (x.topicID !== undefined ? x.topicID : x.topicId) == topicId)
+        return t ? t.name : `Chủ đề ${topicId}`
+    }
 
     const filteredData = dataList.filter(item => {
         const keyword = searchKeyword.toLowerCase()
-        return [item.word, item.reading, item.meaning].some(v => String(v || '').toLowerCase().includes(keyword))
+        const matchesSearch = [item.word, item.reading, item.meaning].some(v => String(v || '').toLowerCase().includes(keyword))
+        
+        const itemTopic = item.topicID !== undefined ? item.topicID : item.topicId
+        const matchesTopic = selectedTopic === 'all' || String(itemTopic || 1) == String(selectedTopic)
+        return matchesSearch && matchesTopic
     })
 
     // Load learned vocabs
     useEffect(() => {
-        const vocabHistory = JSON.parse(localStorage.getItem('learned_vocab') || '[]')
+        const user = JSON.parse(localStorage.getItem('nihongo_user') || '{}')
+        const userId = user.userID || user.userId || 'guest'
+        const vocabHistory = JSON.parse(localStorage.getItem(`learned_vocab_${userId}`) || '[]')
         setLearnedIds(vocabHistory)
     }, [])
 
@@ -25,6 +47,8 @@ function VocabModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
     }
 
     const toggleLearned = (id) => {
+        const user = JSON.parse(localStorage.getItem('nihongo_user') || '{}')
+        const userId = user.userID || user.userId || 'guest'
         let updated = [...learnedIds]
         if (updated.includes(id)) {
             updated = updated.filter(item => item !== id)
@@ -32,7 +56,7 @@ function VocabModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
             updated.push(id)
         }
         setLearnedIds(updated)
-        localStorage.setItem('learned_vocab', JSON.stringify(updated))
+        localStorage.setItem(`learned_vocab_${userId}`, JSON.stringify(updated))
     }
 
     // Pronounce the word using Web Speech API
@@ -65,6 +89,29 @@ function VocabModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
                         />
                     </div>
 
+                    {/* Danh sách chủ đề */}
+                    {topicIds.length > 0 && (
+                        <div className="topic-selector" style={{ display: 'flex', gap: '8px', marginBottom: '14px', overflowX: 'auto', paddingBottom: '8px', scrollbarWidth: 'none' }}>
+                            <button 
+                                className={`tab-btn ${selectedTopic === 'all' ? 'active' : ''}`} 
+                                onClick={() => setSelectedTopic('all')}
+                                style={{ padding: '6px 12px', fontSize: '12px', whiteSpace: 'nowrap', borderRadius: '20px' }}
+                            >
+                                🌐 Tất cả chủ đề
+                            </button>
+                            {topicIds.map(topicId => (
+                                <button
+                                    key={topicId}
+                                    className={`tab-btn ${selectedTopic === topicId ? 'active' : ''}`}
+                                    onClick={() => setSelectedTopic(topicId)}
+                                    style={{ padding: '6px 12px', fontSize: '12px', whiteSpace: 'nowrap', borderRadius: '20px' }}
+                                >
+                                    📁 {getTopicName(topicId)}
+                                </button>
+                            ))}
+                        </div>
+                    )}
+
                     <div className="list-scroll">
                         {loading && <p style={{ textAlign: 'center', padding: '20px', color: 'var(--color-text-muted)' }} className="animate-pulse">Đang kết nối kho từ vựng...</p>}
                         {!loading && filteredData.length === 0 && (
@@ -91,6 +138,11 @@ function VocabModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
                                             <span style={{ fontSize: '10px', background: 'rgba(99, 102, 241, 0.2)', color: 'var(--color-primary-light)', padding: '2px 5px', borderRadius: '4px', fontWeight: 'bold' }}>
                                                 N{item.jlptLevelID || 5}
                                             </span>
+                                            {userSrsMap[id] && (
+                                                <span style={{ fontSize: '10px', background: 'rgba(6, 182, 212, 0.2)', color: 'var(--color-secondary)', padding: '2px 5px', borderRadius: '4px', fontWeight: 'bold' }} title="Đang học theo Spaced Repetition">
+                                                    🔁 SRS
+                                                </span>
+                                            )}
                                         </div>
                                         <span style={{ fontSize: '12px', color: 'var(--color-text-muted)', display: 'block', marginTop: '2px' }}>
                                             {item.reading} - {item.meaning}
@@ -118,13 +170,29 @@ function VocabModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
                                 <span style={{ fontSize: '13px', color: 'var(--color-text-muted)' }}>
                                     Nhấp vào thẻ để xoay lật học nghĩa từ vựng
                                 </span>
-                                <button 
-                                    className="btn btn-secondary"
-                                    onClick={() => toggleLearned(selectedItem.vocabularyID || selectedItem.vocabularyId)}
-                                    style={{ padding: '6px 12px', fontSize: '12px', borderColor: learnedIds.includes(selectedItem.vocabularyID || selectedItem.vocabularyId) ? 'var(--color-success)' : '' }}
-                                >
-                                    {learnedIds.includes(selectedItem.vocabularyID || selectedItem.vocabularyId) ? '✓ Đã thuộc từ này' : '👍 Đánh dấu đã thuộc'}
-                                </button>
+                                <div style={{ display: 'flex', gap: '8px' }}>
+                                    <button 
+                                        className="btn btn-secondary"
+                                        onClick={() => toggleLearned(selectedItem.vocabularyID || selectedItem.vocabularyId)}
+                                        style={{ padding: '6px 12px', fontSize: '12px', borderColor: learnedIds.includes(selectedItem.vocabularyID || selectedItem.vocabularyId) ? 'var(--color-success)' : '' }}
+                                    >
+                                        {learnedIds.includes(selectedItem.vocabularyID || selectedItem.vocabularyId) ? '✓ Đã thuộc' : '👍 Đã thuộc'}
+                                    </button>
+
+                                    {userSrsMap[selectedItem.vocabularyID || selectedItem.vocabularyId] ? (
+                                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '11px', background: 'rgba(6, 182, 212, 0.1)', color: 'var(--color-secondary)', border: '1px solid rgba(6, 182, 212, 0.2)', padding: '6px 12px', borderRadius: '8px', fontWeight: '600' }}>
+                                            🔁 Đang ôn SRS ({userSrsMap[selectedItem.vocabularyID || selectedItem.vocabularyId].intervalDays} ngày)
+                                        </span>
+                                    ) : (
+                                        <button 
+                                            className="btn btn-primary"
+                                            onClick={() => onAddToSrs('VOCABULARY', selectedItem.vocabularyID || selectedItem.vocabularyId)}
+                                            style={{ padding: '6px 12px', fontSize: '12px' }}
+                                        >
+                                            📥 Luyện SRS
+                                        </button>
+                                    )}
+                                </div>
                             </div>
 
                             {/* 3D Flashcard Container */}
@@ -181,6 +249,59 @@ function VocabModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
 
                                 </div>
                             </div>
+
+                            {userSrsMap[selectedItem.vocabularyID || selectedItem.vocabularyId] && (() => {
+                                const srsRecord = userSrsMap[selectedItem.vocabularyID || selectedItem.vocabularyId];
+                                return (
+                                    <div style={{ marginTop: '16px', background: 'rgba(255,255,255,0.02)', border: '1px solid var(--color-border)', borderRadius: '12px', padding: '16px', width: '100%', maxWidth: '400px' }}>
+                                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', borderBottom: '1px solid rgba(255,255,255,0.05)', paddingBottom: '8px' }}>
+                                            <span style={{ fontSize: '12px', fontWeight: 'bold', color: 'var(--color-secondary)' }}>🔁 Trạng thái ôn tập SRS</span>
+                                            <span style={{ fontSize: '11px', color: 'var(--color-text-muted)' }}>
+                                                Dãn cách: {srsRecord.intervalDays} ngày • Lượt: {srsRecord.repetitions}
+                                            </span>
+                                        </div>
+                                        
+                                        <p style={{ fontSize: '11px', color: 'var(--color-text-muted)', marginBottom: '10px', textAlign: 'center' }}>
+                                            Đánh giá nhanh mức độ ghi nhớ để cập nhật lịch ôn:
+                                        </p>
+                                        
+                                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '8px' }}>
+                                            <button 
+                                                className="btn" 
+                                                onClick={(e) => { e.stopPropagation(); onReviewSrs(srsRecord.srsID, 1); }}
+                                                style={{ background: '#f43f5e', color: '#fff', fontSize: '11px', padding: '8px 4px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}
+                                            >
+                                                <strong>Lại</strong>
+                                                <span style={{ fontSize: '9px', opacity: 0.8 }}>Quên</span>
+                                            </button>
+                                            <button 
+                                                className="btn" 
+                                                onClick={(e) => { e.stopPropagation(); onReviewSrs(srsRecord.srsID, 3); }}
+                                                style={{ background: '#f59e0b', color: '#fff', fontSize: '11px', padding: '8px 4px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}
+                                            >
+                                                <strong>Khó</strong>
+                                                <span style={{ fontSize: '9px', opacity: 0.8 }}>Xem lại</span>
+                                            </button>
+                                            <button 
+                                                className="btn" 
+                                                onClick={(e) => { e.stopPropagation(); onReviewSrs(srsRecord.srsID, 4); }}
+                                                style={{ background: '#6366f1', color: '#fff', fontSize: '11px', padding: '8px 4px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}
+                                            >
+                                                <strong>Tốt</strong>
+                                                <span style={{ fontSize: '9px', opacity: 0.8 }}>Bình thường</span>
+                                            </button>
+                                            <button 
+                                                className="btn" 
+                                                onClick={(e) => { e.stopPropagation(); onReviewSrs(srsRecord.srsID, 5); }}
+                                                style={{ background: '#10b981', color: '#fff', fontSize: '11px', padding: '8px 4px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}
+                                            >
+                                                <strong>Dễ</strong>
+                                                <span style={{ fontSize: '9px', opacity: 0.8 }}>Nhớ ngay</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                );
+                            })()}
 
                         </div>
                     ) : (

@@ -23,6 +23,62 @@ function KanjiManager() {
     const [page, setPage] = useState(1)
     const [searchTerm, setSearchTerm] = useState('')
 
+    // Bulk Add States
+    const [bulkData, setBulkData] = useState('')
+    const [bulkJlpt, setBulkJlpt] = useState(5)
+
+    const handleBulkSubmit = async (event) => {
+        event.preventDefault()
+        setError('')
+        if (!bulkData.trim()) {
+            setError('Vui lòng nhập dữ liệu Hán tự hàng loạt.')
+            return
+        }
+
+        const lines = bulkData.split('\n')
+        const kanjis = []
+        for (const line of lines) {
+            const trimmed = line.trim()
+            if (!trimmed) continue
+            
+            const parts = trimmed.split('|')
+            if (parts.length < 2) {
+                setError('Mỗi dòng phải có ít nhất Hán tự và Nghĩa cách nhau bằng dấu | (ví dụ: 水 | Thủy)')
+                return
+            }
+
+            const [character, meaning, onyomi = '', kunyomi = '', strokeCount = '1', radical = ''] = parts.map(p => p.trim())
+            kanjis.push({
+                character,
+                meaning,
+                onyomi,
+                kunyomi,
+                strokeCount: parseInt(strokeCount, 10) || 1,
+                radical,
+                jlptLevelID: bulkJlpt
+            })
+        }
+
+        try {
+            const response = await fetch('http://localhost:8080/api/admin/kanjis/bulk', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(kanjis),
+            })
+
+            if (response.ok) {
+                setBulkData('')
+                setViewMode('list')
+                await loadItems()
+            } else {
+                const errData = await response.json()
+                setError(`Thêm Kanji hàng loạt thất bại: ${errData.message || 'Lỗi không xác định'}`)
+            }
+        } catch (error) {
+            setError('Không thể kết nối đến server để nhập Kanji hàng loạt.')
+        }
+    }
+
     const loadItems = async () => {
         try {
             setLoading(true)
@@ -104,7 +160,48 @@ function KanjiManager() {
     return (
         <GenericCrudPanel title="Quản lý Kanji" description="Quản lý dữ liệu Kanji từ database hiện có.">
             {error ? <p className="module-description" style={{ color: '#b91c1c' }}>{error}</p> : null}
-            {viewMode === 'form' ? (
+            {viewMode === 'bulk' ? (
+                <div>
+                    <div className="toolbar">
+                        <button type="button" className="secondary-btn" onClick={() => { setBulkData(''); setViewMode('list') }}>Quay lại danh sách</button>
+                    </div>
+                    <form onSubmit={handleBulkSubmit} className="form-grid">
+                        <h3 style={{ color: '#fff', margin: '0 0 4px 0', fontSize: '18px' }}>Thêm Kanji Hàng Loạt</h3>
+                        <p style={{ color: 'var(--color-text-muted)', fontSize: '13px', margin: '0 0 16px 0', lineHeight: '1.4' }}>
+                            Nhập danh sách chữ Hán (Kanji) của bạn dưới đây. Định dạng mỗi dòng:<br />
+                            <code>Ký tự | Nghĩa Hán Việt | Onyomi (tùy chọn) | Kunyomi (tùy chọn) | Số nét (tùy chọn) | Bộ thủ (tùy chọn)</code><br />
+                            Ví dụ:<br />
+                            <code>水 | Thủy | スイ | みず | 4 | 水</code><br />
+                            <code>木 | Mộc | モク | き | 4 | 木</code>
+                        </p>
+                        
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', maxWidth: '300px', marginBottom: '12px' }}>
+                            <label style={{ color: 'var(--color-text-light)', fontSize: '13px', fontWeight: 'bold' }}>Cấp độ JLPT áp dụng chung</label>
+                            <select value={bulkJlpt} onChange={(e) => setBulkJlpt(Number(e.target.value))}>
+                                <option value={5}>JLPT N5</option>
+                                <option value={4}>JLPT N4</option>
+                                <option value={3}>JLPT N3</option>
+                                <option value={2}>JLPT N2</option>
+                                <option value={1}>JLPT N1</option>
+                            </select>
+                        </div>
+
+                        <textarea 
+                            rows={10} 
+                            placeholder="水|Thủy|スイ|みず|4|水&#10;木|Mộc|モク|き|4|木" 
+                            value={bulkData} 
+                            onChange={(e) => setBulkData(e.target.value)} 
+                            required 
+                            style={{ fontFamily: 'monospace', height: '180px' }}
+                        />
+
+                        <div className="form-actions">
+                            <button type="submit" className="primary-btn">Nhập {bulkData.split('\n').filter(l => l.trim()).length} chữ Hán</button>
+                            <button type="button" className="secondary-btn" onClick={() => { setBulkData(''); setViewMode('list') }}>Hủy</button>
+                        </div>
+                    </form>
+                </div>
+            ) : viewMode === 'form' ? (
                 <div>
                     <div className="toolbar">
                         <button type="button" className="secondary-btn" onClick={() => { resetForm(); setViewMode('list') }}>Quay lại danh sách</button>
@@ -114,9 +211,25 @@ function KanjiManager() {
                         <input name="meaning" placeholder="Meaning" value={formData.meaning} onChange={(event) => setFormData({ ...formData, meaning: event.target.value })} required />
                         <input name="onyomi" placeholder="Onyomi" value={formData.onyomi} onChange={(event) => setFormData({ ...formData, onyomi: event.target.value })} />
                         <input name="kunyomi" placeholder="Kunyomi" value={formData.kunyomi} onChange={(event) => setFormData({ ...formData, kunyomi: event.target.value })} />
-                        <input name="strokeCount" type="number" placeholder="Stroke Count" value={formData.strokeCount} onChange={(event) => setFormData({ ...formData, strokeCount: Number(event.target.value) })} />
+                        
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                            <label style={{ fontSize: '12px', color: 'var(--color-text-muted)' }}>Số nét vẽ (Không âm)</label>
+                            <input name="strokeCount" type="number" min="1" placeholder="Stroke Count (không âm)" value={formData.strokeCount} onChange={(event) => setFormData({ ...formData, strokeCount: Number(event.target.value) })} required />
+                        </div>
+                        
                         <input name="radical" placeholder="Radical" value={formData.radical} onChange={(event) => setFormData({ ...formData, radical: event.target.value })} />
-                        <input name="jlptLevelID" type="number" placeholder="JLPT Level" value={formData.jlptLevelID} onChange={(event) => setFormData({ ...formData, jlptLevelID: Number(event.target.value) })} />
+                        
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                            <label style={{ fontSize: '12px', color: 'var(--color-text-muted)' }}>Cấp độ JLPT</label>
+                            <select name="jlptLevelID" value={formData.jlptLevelID} onChange={(event) => setFormData({ ...formData, jlptLevelID: Number(event.target.value) })} required>
+                                <option value={5}>JLPT N5</option>
+                                <option value={4}>JLPT N4</option>
+                                <option value={3}>JLPT N3</option>
+                                <option value={2}>JLPT N2</option>
+                                <option value={1}>JLPT N1</option>
+                            </select>
+                        </div>
+                        
                         <div className="form-actions">
                             <button type="submit" className="primary-btn">{editingId ? 'Cập nhật' : 'Thêm mới'}</button>
                             <button type="button" className="secondary-btn" onClick={() => { resetForm(); setViewMode('list') }}>Hủy</button>
@@ -127,7 +240,10 @@ function KanjiManager() {
                 <div>
                     <div className="toolbar toolbar-between">
                         <input className="search-input" placeholder="Tìm kiếm theo ký tự, nghĩa" value={searchTerm} onChange={(event) => { setSearchTerm(event.target.value); setPage(1) }} />
-                        <button type="button" className="primary-btn" onClick={openCreateForm}>Thêm mới</button>
+                        <div style={{ display: 'flex', gap: '8px' }}>
+                            <button type="button" className="secondary-btn" onClick={() => setViewMode('bulk')}>Thêm hàng loạt</button>
+                            <button type="button" className="primary-btn" onClick={openCreateForm}>Thêm mới</button>
+                        </div>
                     </div>
                     <div className="table-wrapper">
                         {loading ? (

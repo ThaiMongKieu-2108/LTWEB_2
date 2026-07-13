@@ -6,6 +6,7 @@ import VocabModule from './VocabModule'
 import GrammarModule from './GrammarModule'
 import KanjiModule from './KanjiModule'
 import ExamModule from './ExamModule'
+import SRSModule from './SRSModule'
 
 // Backend endpoints setup
 const API_READING = 'http://localhost:8080/api/admin/reading'
@@ -13,6 +14,7 @@ const API_LISTENING = 'http://localhost:8080/api/admin/listening'
 const API_VOCAB = 'http://localhost:8080/api/admin/vocabularies'
 const API_GRAMMAR = 'http://localhost:8080/api/admin/grammars'
 const API_KANJI = 'http://localhost:8080/api/admin/kanjis'
+const API_TOPIC = 'http://localhost:8080/api/admin/topics'
 
 function UserLearningApp() {
     const [currentTab, setCurrentTab] = useState('dashboard')
@@ -24,9 +26,76 @@ function UserLearningApp() {
     const [kanjiList, setKanjiList] = useState([])
     const [readingList, setReadingList] = useState([])
     const [listeningList, setListeningList] = useState([])
+    const [topicsList, setTopicsList] = useState([])
     
     const [loading, setLoading] = useState(false)
     const [searchKeyword, setSearchKeyword] = useState('')
+    const [userSrsMap, setUserSrsMap] = useState({ VOCABULARY: {}, KANJI: {}, GRAMMAR: {} })
+
+    const fetchUserSrsMap = async () => {
+        const user = JSON.parse(localStorage.getItem('nihongo_user') || '{}')
+        const userId = user.userID || user.userId
+        if (!userId) return
+
+        try {
+            const res = await fetch(`http://localhost:8080/api/srs/user-srs?userID=${userId}`)
+            if (res.ok) {
+                const data = await res.json()
+                setUserSrsMap(data)
+            }
+        } catch (error) {
+            console.error("Lỗi lấy danh sách SRS người dùng:", error)
+        }
+    }
+
+    const handleAddToSrs = async (itemType, itemID) => {
+        const user = JSON.parse(localStorage.getItem('nihongo_user') || '{}')
+        const userId = user.userID || user.userId
+        if (!userId) {
+            alert("Vui lòng đăng nhập để lưu tiến độ ôn tập.")
+            return
+        }
+
+        try {
+            const res = await fetch('http://localhost:8080/api/srs/add', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    userID: userId,
+                    itemType: itemType,
+                    itemID: itemID
+                })
+            })
+            if (res.ok) {
+                await fetchUserSrsMap()
+            } else {
+                const err = await res.json()
+                alert(err.message || "Không thể thêm vào SRS.")
+            }
+        } catch (error) {
+            console.error("Lỗi thêm vào SRS:", error)
+        }
+    }
+
+    const handleReviewSrs = async (srsID, rating) => {
+        try {
+            const res = await fetch('http://localhost:8080/api/srs/review', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    srsID: srsID,
+                    rating: rating
+                })
+            })
+            if (res.ok) {
+                await fetchUserSrsMap()
+            } else {
+                alert("Lỗi lưu kết quả ôn tập.")
+            }
+        } catch (error) {
+            console.error("Lỗi gửi review:", error)
+        }
+    }
 
     // Fetch all learning data
     useEffect(() => {
@@ -34,12 +103,13 @@ function UserLearningApp() {
             setLoading(true)
             try {
                 // Fetch all endpoints concurrently
-                const [resReading, resListening, resVocab, resGrammar, resKanji] = await Promise.all([
+                const [resReading, resListening, resVocab, resGrammar, resKanji, resTopic] = await Promise.all([
                     fetch(API_READING),
                     fetch(API_LISTENING),
                     fetch(API_VOCAB),
                     fetch(API_GRAMMAR),
-                    fetch(API_KANJI)
+                    fetch(API_KANJI),
+                    fetch(API_TOPIC)
                 ])
 
                 const dReading = resReading.ok ? await resReading.json() : []
@@ -47,19 +117,23 @@ function UserLearningApp() {
                 const dVocab = resVocab.ok ? await resVocab.json() : []
                 const dGrammar = resGrammar.ok ? await resGrammar.json() : []
                 const dKanji = resKanji.ok ? await resKanji.json() : []
+                const dTopic = resTopic.ok ? await resTopic.json() : []
 
                 setReadingList(Array.isArray(dReading) ? dReading : [])
                 setListeningList(Array.isArray(dListening) ? dListening : [])
                 setVocabList(Array.isArray(dVocab) ? dVocab : [])
                 setGrammarList(Array.isArray(dGrammar) ? dGrammar : [])
                 setKanjiList(Array.isArray(dKanji) ? dKanji : [])
+                setTopicsList(Array.isArray(dTopic) ? dTopic : [])
+
+                await fetchUserSrsMap()
             } catch (error) {
                 console.error("Lỗi nạp dữ liệu từ backend:", error)
             }
             setLoading(false)
         }
         fetchAllData()
-    }, [])
+    }, [currentTab]) // fetch updated userSrsMap if tab is clicked
 
     // Reset search keyword on tab change
     useEffect(() => {
@@ -72,6 +146,7 @@ function UserLearningApp() {
     const kanjiFiltered = kanjiList.filter(k => Number(k.jlptLevelID || k.jlptLevelId) === Number(selectedLevel))
     const readingFiltered = readingList.filter(r => Number(r.levelId || r.levelID) === Number(selectedLevel))
     const listeningFiltered = listeningList.filter(l => Number(l.levelId || l.levelID) === Number(selectedLevel))
+    const topicsFiltered = topicsList.filter(t => Number(t.jlptLevelID || t.jlptLevelId) === Number(selectedLevel))
 
     const stats = {
         vocab: vocabFiltered.length,
@@ -113,6 +188,12 @@ function UserLearningApp() {
                     className={`tab-btn ${currentTab === 'dashboard' ? 'active' : ''}`}
                 >
                     📊 Trang Chủ
+                </button>
+                <button 
+                    onClick={() => setCurrentTab('srs')} 
+                    className={`tab-btn ${currentTab === 'srs' ? 'active' : ''}`}
+                >
+                    🧠 Ôn Tập SRS
                 </button>
                 <button 
                     onClick={() => setCurrentTab('vocab')} 
@@ -161,12 +242,19 @@ function UserLearningApp() {
                         setCurrentTab={setCurrentTab} 
                     />
                 )}
+                {currentTab === 'srs' && (
+                    <SRSModule />
+                )}
                 {currentTab === 'vocab' && (
                     <VocabModule 
                         dataList={vocabFiltered} 
+                        topicsList={topicsFiltered}
                         loading={loading}
                         searchKeyword={searchKeyword}
                         setSearchKeyword={setSearchKeyword}
+                        userSrsMap={userSrsMap.VOCABULARY || {}}
+                        onAddToSrs={handleAddToSrs}
+                        onReviewSrs={handleReviewSrs}
                     />
                 )}
                 {currentTab === 'grammar' && (
@@ -175,6 +263,9 @@ function UserLearningApp() {
                         loading={loading}
                         searchKeyword={searchKeyword}
                         setSearchKeyword={setSearchKeyword}
+                        userSrsMap={userSrsMap.GRAMMAR || {}}
+                        onAddToSrs={handleAddToSrs}
+                        onReviewSrs={handleReviewSrs}
                     />
                 )}
                 {currentTab === 'kanji' && (
@@ -183,6 +274,9 @@ function UserLearningApp() {
                         loading={loading}
                         searchKeyword={searchKeyword}
                         setSearchKeyword={setSearchKeyword}
+                        userSrsMap={userSrsMap.KANJI || {}}
+                        onAddToSrs={handleAddToSrs}
+                        onReviewSrs={handleReviewSrs}
                     />
                 )}
                 {currentTab === 'reading' && (

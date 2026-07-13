@@ -65,9 +65,9 @@ class AdminVocabularyControllerTest {
 
         when(repository.save(any(Vocabulary.class))).thenReturn(saved);
 
-        ResponseEntity<Vocabulary> response = controller.createVocabulary(request);
+        ResponseEntity<?> response = controller.createVocabulary(request);
 
         assertEquals(HttpStatus.CREATED, response.getStatusCode());
-        assertEquals("行く", response.getBody().getWord());
+        assertEquals("行く", ((Vocabulary) response.getBody()).getWord());
     }
 }

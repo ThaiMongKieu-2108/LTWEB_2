@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 
-function KanjiModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
+function KanjiModule({ dataList, loading, searchKeyword, setSearchKeyword, userSrsMap = {}, onAddToSrs, onReviewSrs }) {
     const [selectedItem, setSelectedItem] = useState(null)
     const [learnedIds, setLearnedIds] = useState([])
     const [showGrid, setShowGrid] = useState(true)
@@ -16,7 +16,9 @@ function KanjiModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
 
     // Load progress
     useEffect(() => {
-        const kanjiHistory = JSON.parse(localStorage.getItem('learned_kanji') || '[]')
+        const user = JSON.parse(localStorage.getItem('nihongo_user') || '{}')
+        const userId = user.userID || user.userId || 'guest'
+        const kanjiHistory = JSON.parse(localStorage.getItem(`learned_kanji_${userId}`) || '[]')
         setLearnedIds(kanjiHistory)
     }, [])
 
@@ -32,6 +34,8 @@ function KanjiModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
     }
 
     const toggleLearned = (id) => {
+        const user = JSON.parse(localStorage.getItem('nihongo_user') || '{}')
+        const userId = user.userID || user.userId || 'guest'
         let updated = [...learnedIds]
         if (updated.includes(id)) {
             updated = updated.filter(item => item !== id)
@@ -39,7 +43,7 @@ function KanjiModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
             updated.push(id)
         }
         setLearnedIds(updated)
-        localStorage.setItem('learned_kanji', JSON.stringify(updated))
+        localStorage.setItem(`learned_kanji_${userId}`, JSON.stringify(updated))
     }
 
     // Canvas Logic
@@ -177,6 +181,11 @@ function KanjiModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
                                             ✅
                                         </span>
                                     )}
+                                    {userSrsMap[id] && (
+                                        <span style={{ position: 'absolute', top: '2px', left: '3px', fontSize: '9px' }} title="Đang học theo Spaced Repetition">
+                                            🔁
+                                        </span>
+                                    )}
                                 </div>
                             )
                         })}
@@ -198,13 +207,29 @@ function KanjiModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
                                         </span>
                                         <span style={{ fontSize: '13px', color: 'var(--color-text-muted)' }}>Chữ Hán tự Kanji</span>
                                     </div>
+                                <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
                                     <button 
                                         className="btn btn-secondary"
                                         onClick={() => toggleLearned(selectedItem.kanjiID || selectedItem.kanjiId)}
                                         style={{ padding: '6px 12px', fontSize: '12px', borderColor: learnedIds.includes(selectedItem.kanjiID || selectedItem.kanjiId) ? 'var(--color-success)' : '' }}
                                     >
-                                        {learnedIds.includes(selectedItem.kanjiID || selectedItem.kanjiId) ? '✓ Đã thuộc chữ này' : '👍 Đánh dấu đã thuộc'}
+                                        {learnedIds.includes(selectedItem.kanjiID || selectedItem.kanjiId) ? '✓ Đã thuộc' : '👍 Đã thuộc'}
                                     </button>
+
+                                    {userSrsMap[selectedItem.kanjiID || selectedItem.kanjiId] ? (
+                                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '11px', background: 'rgba(6, 182, 212, 0.1)', color: 'var(--color-secondary)', border: '1px solid rgba(6, 182, 212, 0.2)', padding: '6px 12px', borderRadius: '8px', fontWeight: '600' }}>
+                                            🔁 SRS ({userSrsMap[selectedItem.kanjiID || selectedItem.kanjiId].intervalDays} ngày)
+                                        </span>
+                                    ) : (
+                                        <button 
+                                            className="btn btn-primary"
+                                            onClick={() => onAddToSrs('KANJI', selectedItem.kanjiID || selectedItem.kanjiId)}
+                                            style={{ padding: '6px 12px', fontSize: '12px' }}
+                                        >
+                                            📥 Luyện SRS
+                                        </button>
+                                    )}
+                                </div>
                                 </div>
 
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
@@ -239,6 +264,55 @@ function KanjiModule({ dataList, loading, searchKeyword, setSearchKeyword }) {
                                         </p>
                                     </div>
                                 </div>
+
+                                {userSrsMap[selectedItem.kanjiID || selectedItem.kanjiId] && (() => {
+                                    const srsRecord = userSrsMap[selectedItem.kanjiID || selectedItem.kanjiId];
+                                    return (
+                                        <div style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid var(--color-border)', borderRadius: '12px', padding: '16px', width: '100%' }}>
+                                            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', borderBottom: '1px solid rgba(255,255,255,0.05)', paddingBottom: '8px' }}>
+                                                <span style={{ fontSize: '12px', fontWeight: 'bold', color: 'var(--color-secondary)' }}>🔁 Trạng thái ôn tập SRS</span>
+                                                <span style={{ fontSize: '11px', color: 'var(--color-text-muted)' }}>
+                                                    Dãn cách: {srsRecord.intervalDays} ngày • Lượt: {srsRecord.repetitions}
+                                                </span>
+                                            </div>
+                                            
+                                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '8px' }}>
+                                                <button 
+                                                    className="btn" 
+                                                    onClick={(e) => { e.stopPropagation(); onReviewSrs(srsRecord.srsID, 1); }}
+                                                    style={{ background: '#f43f5e', color: '#fff', fontSize: '11px', padding: '8px 4px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}
+                                                >
+                                                    <strong>Lại</strong>
+                                                    <span style={{ fontSize: '9px', opacity: 0.8 }}>Quên</span>
+                                                </button>
+                                                <button 
+                                                    className="btn" 
+                                                    onClick={(e) => { e.stopPropagation(); onReviewSrs(srsRecord.srsID, 3); }}
+                                                    style={{ background: '#f59e0b', color: '#fff', fontSize: '11px', padding: '8px 4px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}
+                                                >
+                                                    <strong>Khó</strong>
+                                                    <span style={{ fontSize: '9px', opacity: 0.8 }}>Xem lại</span>
+                                                </button>
+                                                <button 
+                                                    className="btn" 
+                                                    onClick={(e) => { e.stopPropagation(); onReviewSrs(srsRecord.srsID, 4); }}
+                                                    style={{ background: '#6366f1', color: '#fff', fontSize: '11px', padding: '8px 4px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}
+                                                >
+                                                    <strong>Tốt</strong>
+                                                    <span style={{ fontSize: '9px', opacity: 0.8 }}>Bình thường</span>
+                                                </button>
+                                                <button 
+                                                    className="btn" 
+                                                    onClick={(e) => { e.stopPropagation(); onReviewSrs(srsRecord.srsID, 5); }}
+                                                    style={{ background: '#10b981', color: '#fff', fontSize: '11px', padding: '8px 4px', borderRadius: '8px', border: 'none', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}
+                                                >
+                                                    <strong>Dễ</strong>
+                                                    <span style={{ fontSize: '9px', opacity: 0.8 }}>Nhớ ngay</span>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    );
+                                })()}
 
                             </div>
 

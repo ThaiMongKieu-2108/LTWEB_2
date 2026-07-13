@@ -19,6 +19,57 @@ function ListeningManager() {
     const [page, setPage] = useState(1)
     const [searchTerm, setSearchTerm] = useState('')
 
+    // Bulk Add States
+    const [bulkData, setBulkData] = useState('')
+    const [bulkJlpt, setBulkJlpt] = useState(5)
+
+    const handleBulkSubmit = async (event) => {
+        event.preventDefault()
+        setMessage('')
+        if (!bulkData.trim()) return
+
+        const lines = bulkData.split('\n')
+        const items = []
+        for (const line of lines) {
+            const trimmed = line.trim()
+            if (!trimmed) continue
+            
+            const parts = trimmed.split('|')
+            if (parts.length < 3) {
+                setMessage('Mỗi dòng phải có Tiêu đề, URL âm thanh và Transcript cách nhau bằng dấu | (Tiêu đề | URL âm thanh | Transcript)')
+                return
+            }
+
+            const [title, audioUrl, transcript] = parts.map(p => p.trim())
+            items.push({
+                title,
+                audioUrl,
+                transcript,
+                levelId: bulkJlpt
+            })
+        }
+
+        try {
+            const response = await fetch('http://localhost:8080/api/admin/listening/bulk', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(items),
+            })
+
+            if (response.ok) {
+                setMessage(`Đã thêm thành công ${items.length} bài nghe!`)
+                setBulkData('')
+                setViewMode('list')
+                await loadLessons()
+            } else {
+                const errData = await response.json()
+                setMessage(`Thêm bài nghe hàng loạt thất bại: ${errData.message || 'Lỗi không xác định'}`)
+            }
+        } catch (error) {
+            setMessage('Không thể kết nối đến server để nhập bài nghe hàng loạt.')
+        }
+    }
+
     const loadLessons = async () => {
         try {
             const response = await fetch(API_URL)
@@ -126,7 +177,48 @@ function ListeningManager() {
         <GenericCrudPanel title="Quản lý bài Nghe hiểu" description="Thêm, sửa và xóa nội dung các bài luyện nghe (.mp3) theo các cấp độ JLPT.">
             {message ? <p className="module-message">{message}</p> : null}
 
-            {viewMode === 'form' ? (
+            {viewMode === 'bulk' ? (
+                <div>
+                    <div className="toolbar">
+                        <button type="button" className="secondary-btn" onClick={() => { setBulkData(''); setViewMode('list') }}>Quay lại danh sách</button>
+                    </div>
+                    <form onSubmit={handleBulkSubmit} className="form-grid">
+                        <h3 style={{ color: '#fff', margin: '0 0 4px 0', fontSize: '18px' }}>Thêm Bài Nghe Hàng Loạt</h3>
+                        <p style={{ color: 'var(--color-text-muted)', fontSize: '13px', margin: '0 0 16px 0', lineHeight: '1.4' }}>
+                            Nhập danh sách bài nghe hiểu của bạn dưới đây. Định dạng mỗi dòng:<br />
+                            <code>Tiêu đề bài nghe | Đường dẫn tệp .mp3 | Lời thoại transcript</code><br />
+                            Ví dụ:<br />
+                            <code>🎧 Giao tiếp cơ bản | http://example.com/audio1.mp3 | A: こんにちは。 B: こんにちは。</code><br />
+                            <code>🎧 Tại sân ga | http://example.com/audio2.mp3 | A: 電車 là khi nào đến? B: Sắp đến rồi.</code>
+                        </p>
+                        
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', maxWidth: '300px', marginBottom: '12px' }}>
+                            <label style={{ color: 'var(--color-text-light)', fontSize: '13px', fontWeight: 'bold' }}>Cấp độ JLPT áp dụng chung</label>
+                            <select value={bulkJlpt} onChange={(e) => setBulkJlpt(Number(e.target.value))}>
+                                <option value={5}>JLPT N5</option>
+                                <option value={4}>JLPT N4</option>
+                                <option value={3}>JLPT N3</option>
+                                <option value={2}>JLPT N2</option>
+                                <option value={1}>JLPT N1</option>
+                            </select>
+                        </div>
+
+                        <textarea 
+                            rows={10} 
+                            placeholder="Tiêu đề bài nghe 1|URL audio 1|Transcript 1&#10;Tiêu đề bài nghe 2|URL audio 2|Transcript 2" 
+                            value={bulkData} 
+                            onChange={(e) => setBulkData(e.target.value)} 
+                            required 
+                            style={{ fontFamily: 'monospace', height: '180px' }}
+                        />
+
+                        <div className="form-actions">
+                            <button type="submit" className="primary-btn">Nhập {bulkData.split('\n').filter(l => l.trim()).length} bài nghe</button>
+                            <button type="button" className="secondary-btn" onClick={() => { setBulkData(''); setViewMode('list') }}>Hủy</button>
+                        </div>
+                    </form>
+                </div>
+            ) : viewMode === 'form' ? (
                 <div>
                     <div className="toolbar">
                         <button type="button" className="secondary-btn" onClick={() => { resetForm(); setViewMode('list') }}>
@@ -160,17 +252,21 @@ function ListeningManager() {
                                 style={{ width: '100%', padding: '10px', borderRadius: '4px', border: '1px solid #ccc', fontFamily: 'inherit' }}
                             />
 
-                            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                                <label htmlFor="levelId">Cấp độ JLPT ID:</label>
-                                <input
+                            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                                <label htmlFor="levelId">Cấp độ JLPT:</label>
+                                <select 
                                     id="levelId"
                                     name="levelId"
-                                    type="number"
-                                    placeholder="Cấp độ ID"
                                     value={formData.levelId}
                                     onChange={handleChange}
                                     required
-                                />
+                                >
+                                    <option value={5}>JLPT N5</option>
+                                    <option value={4}>JLPT N4</option>
+                                    <option value={3}>JLPT N3</option>
+                                    <option value={2}>JLPT N2</option>
+                                    <option value={1}>JLPT N1</option>
+                                </select>
                             </div>
                         </div>
 
@@ -185,11 +281,14 @@ function ListeningManager() {
                     <div className="toolbar toolbar-between">
                         <input
                             className="search-input"
-                            placeholder="Tìm kiếm theo tiêu đề bài học nghe..."
+                            placeholder="Tìm kiếm theo tiêu đề hoặc nội dung bài học..."
                             value={searchTerm}
                             onChange={(event) => { setSearchTerm(event.target.value); setPage(1) }}
                         />
-                        <button type="button" className="primary-btn" onClick={openCreateForm}>Thêm bài nghe</button>
+                        <div style={{ display: 'flex', gap: '8px' }}>
+                            <button type="button" className="secondary-btn" onClick={() => setViewMode('bulk')}>Thêm hàng loạt</button>
+                            <button type="button" className="primary-btn" onClick={openCreateForm}>Thêm bài mới</button>
+                        </div>
                     </div>
 
                     <div className="table-wrapper">
