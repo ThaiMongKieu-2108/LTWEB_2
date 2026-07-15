@@ -1,0 +1,397 @@
+/* Scoped styles for the admin dashboard (ported from nihongoboost-admin/src/App.css).
+   Every rule is prefixed with .admin-shell so it cannot leak into the student UI,
+   which already defines its own .empty-state / .search-input / .stats-grid classes. */
+
+.admin-shell {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-bg-main);
+}
+
+.admin-shell .sidebar {
+  width: 280px;
+  background: linear-gradient(180deg, #0e1320 0%, #151b2c 100%);
+  color: white;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border-right: 1px solid var(--color-border);
+}
+
+.admin-shell .content-area {
+  flex: 1;
+  padding: 32px 24px 80px;
+  background: var(--color-bg-main);
+  overflow-y: auto;
+}
+
+.admin-shell .sidebar h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: var(--color-text-title);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.admin-shell .sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.admin-shell .nav-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 14px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--color-text-body);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.admin-shell .nav-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transform: translateX(2px);
+}
+
+.admin-shell .nav-btn.active {
+  background: linear-gradient(135deg, var(--color-primary), #4f46e5);
+  color: white;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.admin-shell .dashboard-header {
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 16px;
+}
+
+.admin-shell .dashboard-header h2 {
+  color: var(--color-text-title);
+  font-weight: 800;
+  font-size: 26px;
+  margin-top: 2px;
+}
+
+.admin-shell .switcher {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  background: rgba(11, 15, 25, 0.6);
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+}
+
+.admin-shell .switch-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 12px;
+  transition: all 0.15s ease;
+  flex: 1;
+  text-align: center;
+}
+
+.admin-shell .switch-btn.active {
+  background: var(--color-primary);
+  color: white;
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-shell .preview-card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-shell .preview-note {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.admin-shell .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--color-primary-light);
+  margin-bottom: 4px;
+}
+
+.admin-shell .subtitle {
+  margin-top: 6px;
+  color: var(--color-text-muted);
+  font-size: 14px;
+}
+
+.admin-shell .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.admin-shell .stat-card,
+.admin-shell .module-card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s ease;
+}
+
+.admin-shell .stat-card:hover,
+.admin-shell .module-card:hover {
+  border-color: rgba(99, 102, 241, 0.4);
+  transform: translateY(-2px);
+}
+
+.admin-shell .stat-label {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.admin-shell .stat-card h3 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: var(--color-primary-light);
+  font-weight: 800;
+}
+
+.admin-shell .form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 20px 0;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  padding: 24px;
+  border-radius: 16px;
+}
+
+.admin-shell .form-grid label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-light);
+}
+
+.admin-shell .form-grid input,
+.admin-shell .form-grid textarea,
+.admin-shell .form-grid select {
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-bg-main);
+  color: var(--color-text-title);
+  outline: none;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.admin-shell .form-grid input:focus,
+.admin-shell .form-grid textarea:focus,
+.admin-shell .form-grid select:focus {
+  border-color: var(--color-primary-light);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.admin-shell .toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.admin-shell .toolbar-between {
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.admin-shell .search-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-bg-card);
+  color: var(--color-text-title);
+  min-width: 220px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.admin-shell .search-input:focus {
+  border-color: var(--color-primary-light);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.admin-shell .form-actions {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.admin-shell .page-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+  color: var(--color-text-body);
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.admin-shell .page-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.admin-shell .empty-state {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 32px 0;
+  font-size: 14px;
+}
+
+.admin-shell .avatar-cell,
+.admin-shell .avatar-placeholder {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(99, 102, 241, 0.15);
+  color: var(--color-primary-light);
+  font-weight: 700;
+  border: 1px solid var(--color-border);
+}
+
+.admin-shell .primary-btn,
+.admin-shell .secondary-btn,
+.admin-shell .danger-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.admin-shell .primary-btn {
+  background: linear-gradient(135deg, var(--color-primary), #4f46e5);
+  color: white;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.admin-shell .primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.4);
+}
+
+.admin-shell .secondary-btn {
+  background: var(--color-border);
+  color: var(--color-text-light);
+}
+
+.admin-shell .secondary-btn:hover {
+  background: rgba(34, 48, 73, 0.8);
+  color: white;
+}
+
+.admin-shell .danger-btn {
+  background: rgba(244, 63, 94, 0.12);
+  color: var(--color-accent);
+  border: 1px solid rgba(244, 63, 94, 0.25);
+}
+
+.admin-shell .danger-btn:hover {
+  background: rgba(244, 63, 94, 0.22);
+  color: white;
+}
+
+.admin-shell .table-wrapper {
+  overflow-x: auto;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  margin: 16px 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-shell table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-shell th,
+.admin-shell td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  font-size: 14px;
+}
+
+.admin-shell th {
+  background: rgba(30, 38, 61, 0.4);
+  color: var(--color-text-title);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.8px;
+}
+
+.admin-shell tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-shell tr:hover td {
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.admin-shell .module-message {
+  color: var(--color-success);
+  font-weight: 600;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .admin-shell {
+    flex-direction: column;
+  }
+
+  .admin-shell .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+}

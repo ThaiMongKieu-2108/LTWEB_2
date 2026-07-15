@@ -1,0 +1,1174 @@
+
+> nihongoboost-frontend@1.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v8.1.3[39m  [2mready in [0m[1m319[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m2:24:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m2:24:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mdependency optimized: [33mxlsx[32m[39m
+[2m2:24:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32moptimized dependencies changed. reloading[39m
+[2m2:32:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m2:34:17 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Objects are not valid as a React child (found: object with keys {message}). If you meant to render a collection of children, use an array instead.
+[39m > throwOnInvalidObjectTypeImpl node_modules/react-dom/cjs/react-dom-client.development.js:6099:12
+ > throwOnInvalidObjectType node_modules/react-dom/cjs/react-dom-client.development.js:6113:10
+ > reconcileChildFibersImpl node_modules/react-dom/cjs/react-dom-client.development.js:7058:10
+ > node_modules/react-dom/cjs/react-dom-client.development.js:7098:32
+ > reconcileChildren node_modules/react-dom/cjs/react-dom-client.development.js:9701:12
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:12049:12
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+
+[2m2:34:17 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <h3> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m2:34:43 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Objects are not valid as a React child (found: object with keys {message}). If you meant to render a collection of children, use an array instead.
+[39m > throwOnInvalidObjectTypeImpl node_modules/react-dom/cjs/react-dom-client.development.js:6099:12
+ > throwOnInvalidObjectType node_modules/react-dom/cjs/react-dom-client.development.js:6113:10
+ > reconcileChildFibersImpl node_modules/react-dom/cjs/react-dom-client.development.js:7058:10
+ > node_modules/react-dom/cjs/react-dom-client.development.js:7098:32
+ > reconcileChildren node_modules/react-dom/cjs/react-dom-client.development.js:9701:12
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:12049:12
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+
+[2m2:34:43 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <h3> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m2:35:37 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mError[22m: Objects are not valid as a React child (found: object with keys {message}). If you meant to render a collection of children, use an array instead.
+[39m > throwOnInvalidObjectTypeImpl node_modules/react-dom/cjs/react-dom-client.development.js:6099:12
+ > throwOnInvalidObjectType node_modules/react-dom/cjs/react-dom-client.development.js:6113:10
+ > reconcileChildFibersImpl node_modules/react-dom/cjs/react-dom-client.development.js:7058:10
+ > node_modules/react-dom/cjs/react-dom-client.development.js:7098:32
+ > reconcileChildren node_modules/react-dom/cjs/react-dom-client.development.js:9701:12
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:12049:12
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+
+[2m2:35:37 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <h3> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m2:36:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/DashboardView.jsx[22m
+[2m2:39:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/BookManager.jsx[22m
+[2m2:39:40 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/BookManager.jsx[22m
+[2m2:41:45 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m2:46:07 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/LibraryModule.jsx[22m
+[2m2:46:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mdependency optimized: [33mepubjs[32m[39m
+[2m2:46:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32moptimized dependencies changed. reloading[39m
+[2m2:46:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/LibraryModule.jsx[22m
+[2m2:46:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/LibraryModule.jsx[22m
+[2m2:51:57 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS ở dashboard: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchSrsStats (http://localhost:5173/src/components/Dashboard.jsx:65:23)
+    at http://localhost:5173/src/components/Dashboard.jsx:75:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:51:57 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:00 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS ở dashboard: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchSrsStats (http://localhost:5173/src/components/Dashboard.jsx:65:23)
+    at http://localhost:5173/src/components/Dashboard.jsx:75:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7880:6)
+    at recursivelyTraverseReconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7867:5)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7892:14)
+[2m2:52:00 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7880:6)
+    at recursivelyTraverseReconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7867:5)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7892:14)
+[2m2:52:02 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi tải đề thi: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchExams (http://localhost:5173/src/components/ExamModule.jsx:29:23)
+    at http://localhost:5173/src/components/ExamModule.jsx:41:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:02 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:04 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi tải sách: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchBooks (http://localhost:5173/src/components/LibraryModule.jsx?t=1784101583207:20:23)
+    at http://localhost:5173/src/components/LibraryModule.jsx?t=1784101583207:30:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:04 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchStats (http://localhost:5173/src/components/SRSModule.jsx:34:22)
+    at http://localhost:5173/src/components/SRSModule.jsx:26:4
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:04 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi tải đề thi: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchExams (http://localhost:5173/src/components/ExamModule.jsx:29:23)
+    at http://localhost:5173/src/components/ExamModule.jsx:41:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7880:6)
+    at doubleInvokeEffectsOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:9103:125)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+[2m2:52:07 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:07 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi tải sách: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchBooks (http://localhost:5173/src/components/LibraryModule.jsx?t=1784101583207:20:23)
+    at http://localhost:5173/src/components/LibraryModule.jsx?t=1784101583207:30:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7880:6)
+    at doubleInvokeEffectsOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:9103:125)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+[2m2:52:07 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS ở dashboard: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchSrsStats (http://localhost:5173/src/components/Dashboard.jsx:65:23)
+    at http://localhost:5173/src/components/Dashboard.jsx:75:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:09 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:12 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS ở dashboard: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchSrsStats (http://localhost:5173/src/components/Dashboard.jsx:65:23)
+    at http://localhost:5173/src/components/Dashboard.jsx:75:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7880:6)
+    at doubleInvokeEffectsOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:9103:125)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+[2m2:52:12 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:14 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchStats (http://localhost:5173/src/components/SRSModule.jsx:34:22)
+    at http://localhost:5173/src/components/SRSModule.jsx:26:4
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:14 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:16 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchStats (http://localhost:5173/src/components/SRSModule.jsx:34:22)
+    at http://localhost:5173/src/components/SRSModule.jsx:26:4
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:16 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:19 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchStats (http://localhost:5173/src/components/SRSModule.jsx:34:22)
+    at http://localhost:5173/src/components/SRSModule.jsx:26:4
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:21 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:21 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchStats (http://localhost:5173/src/components/SRSModule.jsx:34:22)
+    at http://localhost:5173/src/components/SRSModule.jsx:26:4
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:23 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:26 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:28 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:30 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:33 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:33 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS ở dashboard: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchSrsStats (http://localhost:5173/src/components/Dashboard.jsx:65:23)
+    at http://localhost:5173/src/components/Dashboard.jsx:75:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:35 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:37 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:40 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:42 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:45 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:47 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:49 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:52 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:109:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:54 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:56 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:52:59 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:01 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:03 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:06 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:08 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:10 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:13 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:15 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:17 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:20 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:22 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:25 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS ở dashboard: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchSrsStats (http://localhost:5173/src/components/Dashboard.jsx:65:23)
+    at http://localhost:5173/src/components/Dashboard.jsx:75:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7880:6)
+    at doubleInvokeEffectsOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:9103:125)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+[2m2:53:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:29 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi lấy thống kê SRS: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchStats (http://localhost:5173/src/components/SRSModule.jsx:34:22)
+    at http://localhost:5173/src/components/SRSModule.jsx:26:4
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:29 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:32 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:34 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:36 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:39 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi tải đề thi: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchExams (http://localhost:5173/src/components/ExamModule.jsx:29:23)
+    at http://localhost:5173/src/components/ExamModule.jsx:41:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:39 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi tải sách: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchBooks (http://localhost:5173/src/components/LibraryModule.jsx?t=1784101583207:20:23)
+    at http://localhost:5173/src/components/LibraryModule.jsx?t=1784101583207:30:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:41 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:43 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:109:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:46 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:48 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:50 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:53 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:55 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi tải đề thi: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchExams (http://localhost:5173/src/components/ExamModule.jsx:29:23)
+    at http://localhost:5173/src/components/ExamModule.jsx:41:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7880:6)
+    at doubleInvokeEffectsOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:9103:125)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+[2m2:53:55 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi nạp dữ liệu từ backend: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchAllData (http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:104:6)
+    at http://localhost:5173/src/components/UserLearningApp.jsx?t=1784101583207:129:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7797:22)
+    at recursivelyTraversePassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7785:5)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7851:14)
+[2m2:53:58 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mLỗi tải sách: TypeError: Failed to fetch
+    at window.fetch (http://localhost:5173/src/main.jsx?t=1784101583207:23:9)
+    at fetchBooks (http://localhost:5173/src/components/LibraryModule.jsx?t=1784101583207:20:23)
+    at http://localhost:5173/src/components/LibraryModule.jsx?t=1784101583207:30:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:13081:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6796:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:6831:55)
+    at reconnectPassiveEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:7880:6)
+    at doubleInvokeEffectsOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:9103:125)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=2892f934:1030:66)
+[2m2:56:10 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:10 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'prev')
+[39m > Rendition.prev node_modules/epubjs/src/rendition.js:545:37
+ > onClick src/components/EpubReader.jsx:48:91
+    46 |              <div ref={viewerRef} style={{ flex: 1, background: '#fff', borderRadius: '8px', overflow: 'hidden' }} />
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |  ...me="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</button>
+       |                                                                 ^
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+    50 |              </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:10 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:10 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'prev')
+[39m > Rendition.prev node_modules/epubjs/src/rendition.js:545:37
+ > onClick src/components/EpubReader.jsx:48:91
+    46 |              <div ref={viewerRef} style={{ flex: 1, background: '#fff', borderRadius: '8px', overflow: 'hidden' }} />
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |  ...me="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</button>
+       |                                                                 ^
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+    50 |              </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:11 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:11 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'prev')
+[39m > Rendition.prev node_modules/epubjs/src/rendition.js:545:37
+ > onClick src/components/EpubReader.jsx:48:91
+    46 |              <div ref={viewerRef} style={{ flex: 1, background: '#fff', borderRadius: '8px', overflow: 'hidden' }} />
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |  ...me="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</button>
+       |                                                                 ^
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+    50 |              </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:11 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:11 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'prev')
+[39m > Rendition.prev node_modules/epubjs/src/rendition.js:545:37
+ > onClick src/components/EpubReader.jsx:48:91
+    46 |              <div ref={viewerRef} style={{ flex: 1, background: '#fff', borderRadius: '8px', overflow: 'hidden' }} />
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |  ...me="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</button>
+       |                                                                 ^
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+    50 |              </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:11 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:13 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'prev')
+[39m > Rendition.prev node_modules/epubjs/src/rendition.js:545:37
+ > onClick src/components/EpubReader.jsx:48:91
+    46 |              <div ref={viewerRef} style={{ flex: 1, background: '#fff', borderRadius: '8px', overflow: 'hidden' }} />
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |  ...me="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</button>
+       |                                                                 ^
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+    50 |              </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:13 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'prev')
+[39m > Rendition.prev node_modules/epubjs/src/rendition.js:545:37
+ > onClick src/components/EpubReader.jsx:48:91
+    46 |              <div ref={viewerRef} style={{ flex: 1, background: '#fff', borderRadius: '8px', overflow: 'hidden' }} />
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |  ...me="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</button>
+       |                                                                 ^
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+    50 |              </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:14 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:14 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:14 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:14 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'prev')
+[39m > Rendition.prev node_modules/epubjs/src/rendition.js:545:37
+ > onClick src/components/EpubReader.jsx:48:91
+    46 |              <div ref={viewerRef} style={{ flex: 1, background: '#fff', borderRadius: '8px', overflow: 'hidden' }} />
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |  ...me="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</button>
+       |                                                                 ^
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+    50 |              </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:14 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:15 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'next')
+[39m > Rendition.next node_modules/epubjs/src/rendition.js:536:37
+ > onClick src/components/EpubReader.jsx:49:91
+    47 |              <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', padding: '12px 0 0' }}>
+    48 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.prev()}>← Trang trước</but...
+    49 |                  <button className="btn btn-secondary" onClick={() => renditionRef.current?.next()}>Trang sau →</button>
+       |                                                                                             ^
+    50 |              </div>
+    51 |          </div>
+ > executeDispatch node_modules/react-dom/cjs/react-dom-client.development.js:19116:8
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > processDispatchQueue node_modules/react-dom/cjs/react-dom-client.development.js:19166:18
+ > node_modules/react-dom/cjs/react-dom-client.development.js:19767:8
+ > batchedUpdates$1 node_modules/react-dom/cjs/react-dom-client.development.js:3255:39
+ > dispatchEventForPluginEventSystem node_modules/react-dom/cjs/react-dom-client.development.js:19320:6
+ > dispatchEvent node_modules/react-dom/cjs/react-dom-client.development.js:23585:10
+ > dispatchDiscreteEvent node_modules/react-dom/cjs/react-dom-client.development.js:23553:10
+
+[2m2:56:58 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m2:56:58 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m2:56:58 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m2:56:59 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m2:58:02 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted because the media was removed from the document.
+[39m
+[2m2:58:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.jsx[22m
+[2m3:03:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:03:30 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:03:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:03:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:03:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:04:02 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/ReadingModule.jsx[22m
+[2m3:14:13 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:14:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:14:24 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:14:33 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:14:39 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ReadingManager.jsx[22m
+[2m3:14:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/ReadingModule.jsx[22m
+[2m3:15:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ListeningManager.jsx[22m
+[2m3:15:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/admin/ListeningManager.jsx[22m
+[2m3:37:38 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m3:37:39 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m3:37:42 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m3:37:42 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m3:37:48 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m3:37:48 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m3:37:49 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m3:38:13 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted by a call to pause().
+[39m
+[2m3:38:40 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mAbortError[22m: The play() request was interrupted because the media was removed from the document.
+[39m
+[2m3:40:56 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/components/ListeningModule.jsx[22m
+[2m3:42:19 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mNotSupportedError[22m: The element has no supported sources.
+[39m
