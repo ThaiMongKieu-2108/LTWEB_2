@@ -12,6 +12,7 @@ import ReadingManager from './components/ReadingManager'
 import ListeningManager from './components/ListeningManager'
 import ExamManager from './components/ExamManager'
 import TopicManager from './components/TopicManager'
+import BookManager from './components/BookManager'
 const stats = [
   { title: 'Tổng người dùng', value: '1,248', description: 'Tài khoản đang hoạt động' },
   { title: 'Từ vựng', value: '3,520', description: 'Kho dữ liệu hiện có' },
@@ -30,6 +31,7 @@ const modules = [
   { key: 'listening', title: 'Nghe hiểu', component: ListeningManager },
   { key: 'exams', title: 'Đề thi thử', component: ExamManager },
   { key: 'users', title: 'User', component: UserManager },
+  { key: 'books', title: 'Thư viện sách', component: BookManager },
 ]
 
 function App() {

@@ -54,6 +54,9 @@ function VocabModule({ dataList, topicsList = [], loading, searchKeyword, setSea
             updated = updated.filter(item => item !== id)
         } else {
             updated.push(id)
+            if (onAddToSrs && !userSrsMap[id]) {
+                onAddToSrs('VOCABULARY', id)
+            }
         }
         setLearnedIds(updated)
         localStorage.setItem(`learned_vocab_${userId}`, JSON.stringify(updated))
@@ -150,11 +153,25 @@ function VocabModule({ dataList, topicsList = [], loading, searchKeyword, setSea
                                     </div>
                                     
                                     {/* Tick badge learned */}
-                                    {isLearned && (
-                                        <span style={{ position: 'absolute', top: '14px', right: '14px', color: 'var(--color-success)', fontWeight: 'bold', fontSize: '14px' }} title="Đã thuộc">
-                                            ✅
-                                        </span>
-                                    )}
+                                    {/* Tick badge learned */}
+                                    <span 
+                                        onClick={(e) => { e.stopPropagation(); toggleLearned(id); }}
+                                        style={{ 
+                                            position: 'absolute', 
+                                            top: '14px', 
+                                            right: '14px', 
+                                            color: isLearned ? 'var(--color-success)' : 'var(--color-text-muted)', 
+                                            opacity: isLearned ? 1 : 0.2,
+                                            cursor: 'pointer',
+                                            fontSize: '14px',
+                                            transition: 'opacity 0.25s',
+                                            padding: '4px',
+                                            zIndex: 2
+                                        }} 
+                                        title={isLearned ? "Đã thuộc (Nhấp để hủy đánh dấu)" : "Chưa thuộc (Nhấp để đánh dấu đã thuộc và tự động đưa vào ôn SRS)"}
+                                    >
+                                        ✅
+                                    </span>
                                 </div>
                             )
                         })}

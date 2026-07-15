@@ -7,6 +7,7 @@ import GrammarModule from './GrammarModule'
 import KanjiModule from './KanjiModule'
 import ExamModule from './ExamModule'
 import SRSModule from './SRSModule'
+import LibraryModule from './LibraryModule'
 
 // Backend endpoints setup
 const API_READING = 'http://localhost:8080/api/admin/reading'
@@ -231,6 +232,12 @@ function UserLearningApp() {
                 >
                     📝 Phòng Thi Thử
                 </button>
+                <button 
+                    onClick={() => setCurrentTab('library')} 
+                    className={`tab-btn ${currentTab === 'library' ? 'active' : ''}`}
+                >
+                    📚 Thư viện
+                </button>
             </div>
 
             {/* Vùng hiển thị phân hệ tương ứng */}
@@ -306,6 +313,11 @@ function UserLearningApp() {
                         grammarList={grammarFiltered}
                         readingList={readingFiltered}
                         listeningList={listeningFiltered}
+                    />
+                )}
+                {currentTab === 'library' && (
+                    <LibraryModule 
+                        selectedLevel={selectedLevel}
                     />
                 )}
             </div>
